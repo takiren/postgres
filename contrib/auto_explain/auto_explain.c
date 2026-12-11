@@ -15,7 +15,6 @@
 #include <limits.h>
 
 #include "access/parallel.h"
-#include "commands/defrem.h"
 #include "commands/explain.h"
 #include "commands/explain_format.h"
 #include "commands/explain_state.h"
